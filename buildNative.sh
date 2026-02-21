@@ -24,7 +24,7 @@ cd "$SCRIPT_DIR"
 JAVAFX_VERSION="21.0.5"
 WIN_JAVA="/mnt/c/Program Files/Java/jdk-24/bin/java.exe"
 WIN_JAVAW="/mnt/c/Program Files/Java/jdk-24/bin/javaw.exe"
-MAIN_CLASS="com.dashjump.AppDashJump"
+MAIN_CLASS="com.mtgadatadesktop.AppMtgaDataDesktop"
 M2="$HOME/.m2/repository/org/openjfx"
 
 # JavaFX modules needed at runtime

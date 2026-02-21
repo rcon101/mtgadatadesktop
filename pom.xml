@@ -5,8 +5,8 @@
                              https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.dashjump</groupId>
-    <artifactId>dashjump</artifactId>
+    <groupId>com.mtgadatadesktop</groupId>
+    <artifactId>mtgadatadesktop</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>jar</packaging>
 
@@ -15,7 +15,7 @@
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <javafx.version>21.0.5</javafx.version>
-        <main.class>com.dashjump.AppDashJump</main.class>
+        <main.class>com.mtgadatadesktop.AppMtgaDataDesktop</main.class>
     </properties>
 
     <dependencies>
@@ -108,7 +108,7 @@
                                 <phase>package</phase>
                                 <goals><goal>shade</goal></goals>
                                 <configuration>
-                                    <outputFile>${project.build.directory}/dashjump-${project.version}-all.jar</outputFile>
+                                    <outputFile>${project.build.directory}/mtgadatadesktop-${project.version}-all.jar</outputFile>
                                     <filters>
                                         <!-- Strip module-info so the JVM treats the jar as unnamed module -->
                                         <filter>
@@ -124,7 +124,7 @@
                                     <transformers>
                                         <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
                                             <!-- Launcher does NOT extend Application — required for fat-JAR bootstrap -->
-                                            <mainClass>com.dashjump.Launcher</mainClass>
+                                            <mainClass>com.mtgadatadesktop.Launcher</mainClass>
                                         </transformer>
                                         <transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer"/>
                                     </transformers>

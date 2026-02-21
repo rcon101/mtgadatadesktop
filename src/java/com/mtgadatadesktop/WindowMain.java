@@ -1,4 +1,4 @@
-package com.dashjump;
+package com.mtgadatadesktop;
 
 import javafx.scene.Scene;
 import javafx.scene.layout.StackPane;
@@ -17,7 +17,7 @@ public class WindowMain {
 
     public static final int    WIDTH  = 800;
     public static final int    HEIGHT = 500;
-    public static final String TITLE  = "Dash Jump";
+    public static final String TITLE  = "MtgaDataDesktop";
 
     private final Stage     stage;
     private final Navigator navigator;
@@ -37,7 +37,7 @@ public class WindowMain {
         this.navigator = new Navigator(root);
     }
 
-    /** Returns the Navigator so GameDashJump can drive screen transitions. */
+    /** Returns the Navigator so GameMtgaDataDesktop can drive screen transitions. */
     public Navigator getNavigator() {
         return navigator;
     }

@@ -1,4 +1,4 @@
-package com.dashjump;
+package com.mtgadatadesktop;
 
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
@@ -29,7 +29,7 @@ public class ScreenLogin extends StackPane {
         setStyle("-fx-background-color: #1a1a2e;");
 
         // --- Header ---
-        Label titleLabel = new Label("Dash Jump");
+        Label titleLabel = new Label("MtgaDataDesktop");
         titleLabel.setStyle(
             "-fx-font-size: 32px;" +
             "-fx-font-weight: bold;" +

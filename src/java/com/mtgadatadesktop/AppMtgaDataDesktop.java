@@ -1,17 +1,17 @@
-package com.dashjump;
+package com.mtgadatadesktop;
 
 import javafx.application.Application;
 import javafx.stage.Stage;
 
 /**
  * JavaFX application entry point.
- * Keep this class thin — all setup lives in GameDashJump.
+ * Keep this class thin — all setup lives in GameMtgaDataDesktop.
  */
-public class AppDashJump extends Application {
+public class AppMtgaDataDesktop extends Application {
 
     @Override
     public void start(Stage primaryStage) {
-        new GameDashJump(primaryStage).start();
+        new GameMtgaDataDesktop(primaryStage).start();
     }
 
     public static void main(String[] args) {

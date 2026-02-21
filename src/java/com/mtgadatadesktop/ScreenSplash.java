@@ -1,4 +1,4 @@
-package com.dashjump;
+package com.mtgadatadesktop;
 
 import javafx.animation.PauseTransition;
 import javafx.geometry.Pos;
@@ -32,7 +32,7 @@ public class ScreenSplash extends StackPane {
     private void buildUI() {
         setStyle("-fx-background-color: #1a1a2e;");
 
-        Label titleLabel = new Label("Dash Jump");
+        Label titleLabel = new Label("MtgaDataDesktop");
         titleLabel.setStyle(
             "-fx-font-size: 52px;" +
             "-fx-font-weight: bold;" +

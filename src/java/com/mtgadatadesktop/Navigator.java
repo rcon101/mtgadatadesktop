@@ -1,4 +1,4 @@
-package com.dashjump;
+package com.mtgadatadesktop;
 
 import javafx.scene.Parent;
 import javafx.scene.layout.StackPane;
