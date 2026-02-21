@@ -1,0 +1,12 @@
+buildInstaller.sh
+buildJar.sh
+bin/*
+.vscode/*
+
+target
+target/*
+
+dist
+dist/*
+
+.env
